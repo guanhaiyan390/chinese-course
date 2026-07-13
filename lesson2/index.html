@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 2 — Initials and Finals | Mandarin Chinese</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" />
+</head>
+<body>
+<div class="app">
+
+  <div class="top-bar">
+    <div>
+      <div class="lesson-tag">Mandarin Chinese · Lesson 2</div>
+      <div class="lesson-title">Understanding Pinyin: Initials and Finals</div>
+    </div>
+    <i class="ti ti-language" aria-hidden="true"></i>
+  </div>
+
+  <div class="progress-wrap">
+    <div class="prog-labels">
+      <span>Lesson progress</span>
+      <span id="prog-pct">0%</span>
+    </div>
+    <div class="prog-track">
+      <div class="prog-fill" id="prog-fill"></div>
+    </div>
+    <div class="sdots" id="sdots"></div>
+  </div>
+
+  <div class="sections">
+
+    <!-- 0: Learning Objectives -->
+    <div class="sec" data-sec="0">
+      <div class="sec-label">Learning Objectives</div>
+      <h2>By the end of this lesson you will be able to…</h2>
+      <div class="obj-list">
+        <div class="obj-item"><i class="ti ti-circle-check obj-icon"></i>Understand what Chinese initials (声母) are</div>
+        <div class="obj-item"><i class="ti ti-circle-check obj-icon"></i>Understand what Chinese finals (韵母) are</div>
+        <div class="obj-item"><i class="ti ti-circle-check obj-icon"></i>Recognize the structure of a Pinyin syllable</div>
+        <div class="obj-item"><i class="ti ti-circle-check obj-icon"></i>Build simple Pinyin syllables by combining initials and finals</div>
+      </div>
+    </div>
+
+    <!-- 1: Introduction -->
+    <div class="sec" data-sec="1">
+      <div class="sec-label">Part 1 · Introduction</div>
+      <h2>What is Pinyin made of?</h2>
+      <p>Most Pinyin syllables are made of two parts — an <span class="hl-init">initial</span> (声母) and a <span class="hl-fin">final</span> (韵母). Put them together and you get a complete syllable.</p>
+      <div class="combo-demo" id="intro-combos"></div>
+      <div class="legend">
+        <div class="leg"><div class="leg-dot" style="background:#B5D4F4"></div>Initial — consonant start</div>
+        <div class="leg"><div class="leg-dot" style="background:#9FE1CB"></div>Final — vowel core</div>
+      </div>
+      <div class="info-box">
+        <p>Think of the initial as the "starter" and the final as the "core" of the sound. Most syllables need both — but some finals can stand alone as a complete syllable.</p>
+      </div>
+    </div>
+
+    <!-- 2: Initials -->
+    <div class="sec" data-sec="2">
+      <div class="sec-label">Part 2 · Initials (声母)</div>
+      <h2>What are initials?</h2>
+      <p>Initials are the <span class="hl-init">consonant sounds</span> at the beginning of a syllable. Tap any pill below to hear that initial sound in a real Chinese word.</p>
+      <div class="pill-group" id="init-pills"></div>
+      <table class="word-table" style="margin-top:1.25rem">
+        <thead>
+          <tr><th>Character</th><th>Pinyin</th><th>Initial</th><th>Meaning</th><th></th></tr>
+        </thead>
+        <tbody id="init-table"></tbody>
+      </table>
+    </div>
+
+    <!-- 3: Finals -->
+    <div class="sec" data-sec="3">
+      <div class="sec-label">Part 3 · Finals (韵母)</div>
+      <h2>What are finals?</h2>
+      <p>Finals are the <span class="hl-fin">vowel sounds</span> that come after the initial. They carry the tone and give each syllable its shape. Tap any pill to hear it in a real word.</p>
+      <div class="pill-group" id="final-pills"></div>
+      <table class="word-table" style="margin-top:1.25rem">
+        <thead>
+          <tr><th>Pinyin</th><th>Final</th><th>Meaning</th><th></th></tr>
+        </thead>
+        <tbody id="final-table"></tbody>
+      </table>
+    </div>
+
+    <!-- 4: How Pinyin Combines -->
+    <div class="sec" data-sec="4">
+      <div class="sec-label">Part 4 · How Pinyin Combines</div>
+      <h2>Initial + Final = Syllable</h2>
+      <p>Chinese syllables are built by combining an initial and a final. Tap any card to hear the word spoken in Mandarin.</p>
+      <div class="combine-grid" id="combine-grid"></div>
+    </div>
+
+    <!-- 5: Practice -->
+    <div class="sec" data-sec="5">
+      <div class="sec-label">Part 5 · Practice</div>
+      <h2>Build the syllable</h2>
+      <p>Look at the initial and final, say the result aloud, then reveal and listen to check.</p>
+      <div class="prac-area" id="prac-area"></div>
+    </div>
+
+    <!-- 6: Repeat After Me -->
+    <div class="sec" data-sec="6">
+      <div class="sec-label">Part 5.5 · Repeat After Me</div>
+      <h2>Listen and repeat</h2>
+      <p>Press play to hear each word. Then press "I repeated" three times to track your practice.</p>
+      <div class="rep-grid" id="rep-grid"></div>
+    </div>
+
+    <!-- 7: Common Mistakes -->
+    <div class="sec" data-sec="7">
+      <div class="sec-label">Part 6 · Common Mistakes</div>
+      <h2>Watch out for these</h2>
+      <div class="mis-list">
+        <div class="mis"><strong>Confusing initials with finals.</strong> Initials are always the consonant at the start — finals are the vowel core. They are never interchangeable.</div>
+        <div class="mis"><strong>Forgetting that some syllables have no initial.</strong> Finals like "a", "e", "ai", "ao" can stand alone — 啊 (a) and 哦 (o) are complete syllables with no initial.</div>
+        <div class="mis"><strong>Pronouncing Pinyin letters using English sounds.</strong> Pinyin uses Roman letters but with Mandarin sounds. Always learn the Chinese pronunciation — never map it to English.</div>
+      </div>
+    </div>
+
+    <!-- 8: Quiz -->
+    <div class="sec" data-sec="8">
+      <div class="sec-label">Part 7 · Quiz</div>
+      <h2>Quick check — 5 questions</h2>
+      <div class="quiz-card">
+        <div class="qprog-row">
+          <span class="qprog-lbl" id="ql">Question 1 of 5</span>
+          <div class="qprog-track"><div class="qprog-fill" id="qpf"></div></div>
+          <span class="qprog-lbl" id="qscore">0 / 5</span>
+        </div>
+        <div id="quiz-main">
+          <div class="qq-text" id="qq"></div>
+          <div class="qopts" id="qopts"></div>
+          <div class="qfb" id="qfb"></div>
+          <button class="qnext" id="qnext" onclick="nextQ()">Next <i class="ti ti-arrow-right"></i></button>
+        </div>
+        <div class="score-area" id="score-area">
+          <div class="score-big" id="sc-num"></div>
+          <div class="score-msg" id="sc-msg"></div>
+          <button class="retry-btn" onclick="restartQ()">Try again</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9: Homework -->
+    <div class="sec" data-sec="9">
+      <div class="sec-label">Part 8 · Homework</div>
+      <h2>Practice before next lesson</h2>
+      <div class="hw-list">
+        <div class="hw-item"><span class="hw-num">1</span>Pick 10 Pinyin words you know and identify the initial and final in each one.</div>
+        <div class="hw-item"><span class="hw-num">2</span>Build 5 new Pinyin syllables by combining different initials and finals — say them aloud.</div>
+        <div class="hw-item"><span class="hw-num">3</span>Practice reading ma, ni, hao, da, ba three times each from memory.</div>
+      </div>
+    </div>
+
+    <!-- 10: Next Lesson -->
+    <div class="sec" data-sec="10">
+      <div class="sec-label">Part 9 · Next Lesson</div>
+      <h2>Coming up next</h2>
+      <div class="preview-card">
+        <div class="prev-header">
+          <div class="prev-tag">Lesson 3</div>
+          <h3>Mastering Initials: b, p, m, f</h3>
+          <div class="prev-sub">声母 b · p · m · f · Comparing similar sounds</div>
+        </div>
+        <div class="prev-body">
+          <div class="prev-topics-label">Topics covered</div>
+          <div class="prev-topics">
+            <div class="prev-topic"><i class="ti ti-point"></i>Pronouncing b, p, m, f correctly in Mandarin</div>
+            <div class="prev-topic"><i class="ti ti-point"></i>Comparing similar-sounding initials</div>
+            <div class="prev-topic"><i class="ti ti-point"></i>Pronunciation practice with real Chinese words</div>
+          </div>
+        </div>
+        <div class="prev-footer">
+          <span class="pf-left">Complete lesson 2 homework first</span>
+          <span class="pf-right">Lesson 3 <i class="ti ti-arrow-right"></i></span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /sections -->
+</div><!-- /app -->
+
+<script src="script.js"></script>
+</body>
+</html>

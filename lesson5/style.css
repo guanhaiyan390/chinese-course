@@ -1,0 +1,330 @@
+/* ============================================================
+   Mandarin Chinese Course — Lesson 5
+   style.css
+   ============================================================ */
+
+:root {
+  --accent:       #0F6E56;
+  --accent-light: #D4F0E8;
+  --accent-mid:   #7ECDB8;
+  --accent-dark:  #085041;
+
+  --bg:        #ffffff;
+  --bg-sec:    #f5f5f5;
+  --bg-ter:    #ebebeb;
+  --border:    #e0e0e0;
+  --border-sec:#c8c8c8;
+  --text:      #1a1a1a;
+  --text-sec:  #555555;
+  --text-ter:  #888888;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:        #141414;
+    --bg-sec:    #1e1e1e;
+    --bg-ter:    #2a2a2a;
+    --border:    #2e2e2e;
+    --border-sec:#444444;
+    --text:      #f0f0f0;
+    --text-sec:  #aaaaaa;
+    --text-ter:  #666666;
+    --accent-light: #0a2e25;
+    --accent-mid:   #145c44;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.app { max-width: 680px; margin: 0 auto; padding: 0 0 4rem; }
+
+/* ── Top bar ── */
+.top-bar {
+  display: flex; align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem .5rem;
+  border-bottom: .5px solid var(--border);
+}
+.top-bar .ti { font-size: 22px; color: var(--text-ter); }
+.lesson-tag {
+  font-size: 11px; font-weight: 500;
+  letter-spacing: .07em; text-transform: uppercase;
+  color: var(--text-ter);
+}
+.lesson-title { font-size: 15px; font-weight: 500; }
+
+/* ── Progress ── */
+.progress-wrap {
+  padding: .75rem 1.5rem;
+  background: var(--bg-sec);
+  border-bottom: .5px solid var(--border);
+}
+.prog-labels {
+  display: flex; justify-content: space-between;
+  font-size: 11px; color: var(--text-ter); margin-bottom: 5px;
+}
+.prog-track { height: 5px; background: var(--border); border-radius: 3px; overflow: hidden; }
+.prog-fill {
+  height: 100%; width: 0%; background: var(--accent);
+  border-radius: 3px; transition: width .4s ease;
+}
+.sdots { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.sdot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--border); transition: background .3s; cursor: default;
+}
+.sdot.done { background: var(--accent); }
+
+/* ── Sections ── */
+.sections { padding: 0 1.5rem; }
+.sec { padding: 2rem 0; border-bottom: .5px solid var(--border); }
+.sec:last-child { border-bottom: none; }
+.sec-label {
+  font-size: 11px; font-weight: 500;
+  letter-spacing: .07em; text-transform: uppercase;
+  color: var(--text-ter); margin-bottom: .4rem;
+}
+.sec h2 { font-size: 18px; font-weight: 500; margin-bottom: .75rem; }
+.sec p { font-size: 15px; color: var(--text-sec); line-height: 1.7; }
+.sec strong { font-weight: 600; color: var(--text); }
+
+/* ── Obj list ── */
+.obj-list { margin-top: .75rem; display: flex; flex-direction: column; gap: 8px; }
+.obj-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 14px; color: var(--text-sec); line-height: 1.5;
+}
+.obj-icon { color: var(--accent); font-size: 16px; margin-top: 1px; flex-shrink: 0; }
+
+/* ── Info box ── */
+.info-box {
+  background: var(--bg-sec); border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem; margin-top: 1rem;
+}
+.info-box p { font-size: 14px; color: var(--text-sec); line-height: 1.7; }
+
+/* ── Initial badge row ── */
+.initial-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: .75rem; }
+.init-badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 48px; height: 48px; border-radius: var(--radius-lg);
+  font-size: 1.5rem; font-weight: 600;
+}
+.init-g { background: #DDEAF7; color: #185FA5; }
+.init-k { background: #F5E4DD; color: #993C1D; }
+.init-h { background: #D4F0E8; color: #0F6E56; }
+.init-j { background: #EDE1F5; color: #7B3FA0; }
+.init-q { background: #F5EDD4; color: #8A5C1A; }
+.init-x { background: #DDEAF7; color: #1A5FA0; }
+
+/* ── Sound card ── */
+.sound-card {
+  background: var(--bg);
+  border: .5px solid var(--border);
+  border-left: 3px solid var(--sc-color, var(--accent));
+  border-radius: var(--radius-lg);
+  padding: 1.25rem; margin-top: 1rem;
+}
+.sc-head { display: flex; align-items: center; gap: 12px; margin-bottom: .75rem; }
+.sc-letter {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 52px; height: 52px; border-radius: var(--radius-lg);
+  font-size: 1.8rem; font-weight: 600; flex-shrink: 0;
+}
+.sc-label {
+  font-size: 11px; font-weight: 500; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--sc-color, var(--accent)); margin-bottom: 2px;
+}
+.sc-desc { font-size: 14px; color: var(--text-sec); line-height: 1.5; }
+.sc-word {
+  display: flex; align-items: center; gap: 12px;
+  padding: .75rem 1rem; background: var(--bg-sec);
+  border-radius: var(--radius-md); margin-bottom: .75rem;
+}
+.sc-hz { font-size: 2rem; line-height: 1; }
+.sc-py { font-size: 1rem; font-weight: 500; color: var(--sc-color, var(--accent)); }
+.sc-en { font-size: 13px; color: var(--text-sec); margin-top: 2px; }
+.sc-tip {
+  font-size: 13px; color: var(--text-sec);
+  padding: .65rem .9rem; background: var(--bg-sec);
+  border-radius: var(--radius-md); margin-bottom: .75rem; line-height: 1.6;
+}
+.sc-tip strong { color: var(--text); font-weight: 600; }
+
+/* ── Play buttons ── */
+.play-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 14px; font-size: 13px; font-family: inherit;
+  background: transparent;
+  border: .5px solid var(--sc-color, var(--border-sec));
+  border-radius: var(--radius-md);
+  cursor: pointer; color: var(--sc-color, var(--text-sec));
+  transition: background .12s;
+}
+.play-btn:hover { background: var(--bg-sec); }
+
+.play-btn-sm {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; font-size: 13px; font-family: inherit;
+  background: transparent;
+  border: .5px solid var(--sc-color, var(--border-sec));
+  border-radius: var(--radius-md);
+  cursor: pointer; color: var(--sc-color, var(--text-sec));
+  transition: background .12s;
+}
+.play-btn-sm:hover { background: var(--bg-sec); }
+
+/* ── Compare card ── */
+.compare-card {
+  background: var(--bg); border: .5px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1.25rem; margin-top: 1rem;
+}
+.compare-title {
+  font-size: 13px; font-weight: 600; color: var(--text);
+  margin-bottom: .85rem;
+}
+.compare-row { display: grid; gap: 10px; margin-bottom: 1rem; }
+.two-col   { grid-template-columns: 1fr 1fr; }
+.three-col { grid-template-columns: 1fr 1fr 1fr; }
+.cmp-side { padding: 1rem; border-radius: var(--radius-md); text-align: center; }
+.cmp-letter { font-size: 2rem; font-weight: 600; margin-bottom: 6px; }
+.cmp-desc { font-size: 13px; line-height: 1.5; }
+.compare-label { font-size: 14px; font-weight: 500; color: var(--text); margin-bottom: .6rem; }
+.try-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: .75rem; }
+.try-pill {
+  display: flex; align-items: center; gap: 8px;
+  padding: .5rem 1rem; background: var(--bg-sec);
+  border-radius: var(--radius-md);
+}
+.try-py { font-size: 1.1rem; font-weight: 500; }
+
+/* ── Repeat grid ── */
+.rep-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 8px; margin-top: 1rem;
+}
+.rep-card {
+  background: var(--bg); border: .5px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1rem .5rem; text-align: center;
+}
+.rep-hz { font-size: 1.6rem; margin-bottom: 4px; }
+.rep-py { font-size: .95rem; font-weight: 500; margin-bottom: 4px; }
+.rep-en { font-size: 12px; color: var(--text-ter); margin-bottom: 8px; }
+.rep-btn {
+  width: 100%; padding: 5px 0; font-size: 12px; font-family: inherit;
+  background: transparent; border: .5px solid var(--border-sec);
+  border-radius: var(--radius-md); cursor: pointer;
+  color: var(--text-sec); margin-top: 3px; transition: background .12s;
+}
+.rep-btn:hover { background: var(--bg-sec); }
+.rep-count { font-size: 11px; color: var(--text-ter); margin-top: 5px; }
+.rep-done { color: #3B6D11; font-weight: 500; }
+
+/* ── Common mistakes ── */
+.mis-list { margin-top: .75rem; display: flex; flex-direction: column; gap: 10px; }
+.mis {
+  background: var(--bg-sec); border-radius: var(--radius-md);
+  padding: .9rem 1.1rem; font-size: 14px; line-height: 1.6; color: var(--text-sec);
+}
+.mis strong { color: var(--text); font-weight: 600; }
+
+/* ── Quiz ── */
+.quiz-card {
+  background: var(--bg); border: .5px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1.25rem; margin-top: 1rem;
+}
+.qprog-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: .75rem; }
+.qprog-lbl { font-size: 12px; color: var(--text-ter); }
+.qprog-track {
+  flex: 1; height: 4px; background: var(--border);
+  border-radius: 2px; margin: 0 12px; overflow: hidden;
+}
+.qprog-fill { height: 100%; width: 0%; background: var(--accent); border-radius: 2px; transition: width .3s; }
+.qq-text { font-size: 15px; font-weight: 500; margin-bottom: 1rem; line-height: 1.5; }
+.qopts { display: flex; flex-direction: column; gap: 7px; }
+.qopt {
+  padding: .7rem 1rem; font-size: 14px; font-family: inherit;
+  background: var(--bg-sec); border: .5px solid var(--border);
+  border-radius: var(--radius-md); cursor: pointer;
+  text-align: left; color: var(--text); transition: background .12s;
+}
+.qopt:hover:not(:disabled) { background: var(--bg-ter); }
+.qopt.correct { background: #EAF3DE; border-color: #3B6D11; color: #27500A; }
+.qopt.wrong   { background: #FCEBEB; border-color: #A32D2D; color: #791F1F; }
+.qfb { font-size: 13px; min-height: 18px; margin-top: .75rem; color: var(--text-sec); }
+.qnext {
+  display: none; margin-top: .75rem; padding: 7px 16px;
+  font-size: 13px; font-family: inherit; background: transparent;
+  border: .5px solid var(--border-sec); border-radius: var(--radius-md);
+  cursor: pointer; color: var(--text);
+}
+.score-area { text-align: center; padding: 1.5rem 1rem; display: none; }
+.score-big { font-size: 2.8rem; font-weight: 500; }
+.score-msg { font-size: 14px; color: var(--text-sec); margin-top: .5rem; line-height: 1.6; }
+.retry-btn {
+  margin-top: 1rem; padding: 7px 18px; font-size: 13px; font-family: inherit;
+  background: transparent; border: .5px solid var(--border-sec);
+  border-radius: var(--radius-md); cursor: pointer; color: var(--text);
+}
+
+/* ── Homework ── */
+.hw-list { margin-top: .75rem; display: flex; flex-direction: column; gap: 8px; }
+.hw-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: .85rem 1rem; background: var(--bg-sec);
+  border-radius: var(--radius-md); font-size: 14px;
+  color: var(--text-sec); line-height: 1.5;
+}
+.hw-num { font-size: 13px; font-weight: 500; color: var(--text); flex-shrink: 0; min-width: 18px; }
+
+/* ── Next lesson preview ── */
+.preview-card {
+  background: var(--bg); border: .5px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden; margin-top: 1rem;
+}
+.prev-header {
+  background: #E6F1FB; padding: 1.25rem 1.5rem;
+  border-bottom: .5px solid #B5D4F4;
+}
+.prev-tag {
+  font-size: 11px; font-weight: 500; letter-spacing: .07em;
+  text-transform: uppercase; color: #185FA5; margin-bottom: 4px;
+}
+.prev-header h3 { font-size: 17px; font-weight: 500; color: #0C447C; margin-bottom: 3px; }
+.prev-sub { font-size: 13px; color: #185FA5; }
+.prev-body { padding: 1.25rem 1.5rem; }
+.prev-topics-label {
+  font-size: 13px; font-weight: 500; color: var(--text-ter);
+  letter-spacing: .04em; text-transform: uppercase; margin-bottom: .75rem;
+}
+.prev-topics { display: flex; flex-direction: column; gap: 8px; }
+.prev-topic { display: flex; align-items: center; gap: 9px; font-size: 14px; color: var(--text-sec); }
+.prev-topic .ti { font-size: 15px; color: #185FA5; flex-shrink: 0; }
+.prev-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1rem 1.5rem; border-top: .5px solid var(--border);
+  background: var(--bg-sec);
+}
+.pf-left { font-size: 13px; color: var(--text-ter); }
+.pf-right { display: flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 500; color: #185FA5; }
+
+/* ── Responsive ── */
+@media (max-width: 520px) {
+  .rep-grid { grid-template-columns: repeat(2, 1fr); }
+  .three-col { grid-template-columns: 1fr 1fr 1fr; }
+  .sections { padding: 0 1rem; }
+  .top-bar, .progress-wrap { padding-left: 1rem; padding-right: 1rem; }
+  .initial-row { gap: 7px; }
+  .init-badge { width: 42px; height: 42px; font-size: 1.3rem; }
+}

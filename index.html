@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn Chinese Online | Mandarin for Beginners &amp; Chinese Speaking Practice</title>
+<meta name="description" content="Learn Mandarin pronunciation, practical Chinese conversations and everyday vocabulary with Chinese lessons for beginners. Chinese speaking practice built for English-speaking beginners. Lifetime access, one payment.">
+<meta name="keywords" content="learn Chinese online, Mandarin for beginners, Chinese speaking practice, learn Mandarin pronunciation, practical Chinese conversations, Chinese lessons for beginners">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --color-bg: #160B2E;
+  --color-bg-alt: #1D0F3D;
+  --color-surface: #2A1454;
+  --color-surface-alt: #33185F;
+  --color-border: rgba(184, 169, 217, 0.18);
+  --color-accent: #7F5FD1;
+  --color-accent-strong: #9B7BEA;
+  --color-accent-soft: rgba(127, 95, 209, 0.15);
+  --color-gold: #D4AF6A;
+  --color-gold-strong: #E4C688;
+  --color-text: #F5F1FA;
+  --color-text-muted: #B8A9D9;
+  --color-text-faint: #8577A8;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-zh: 'Noto Serif SC', serif;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --container-width: 1160px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 0.2s;
+  --dur-base: 0.4s;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  position: relative;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M0 30H60M30 0V60' stroke='%237F5FD1' stroke-opacity='0.05' stroke-width='1'/%3E%3Crect x='12' y='12' width='36' height='36' fill='none' stroke='%237F5FD1' stroke-opacity='0.045' stroke-width='1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+section { position: relative; padding: var(--space-2xl) 0; }
+
+.section-eyebrow {
+  font-family: var(--font-zh);
+  font-size: 0.95rem;
+  color: var(--color-gold);
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-xs);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+
+.section-subtitle {
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  max-width: 560px;
+  margin-bottom: var(--space-lg);
+}
+
+.text-accent { color: var(--color-accent-strong); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius-sm);
+  transition: transform var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-gold-strong), var(--color-gold));
+  color: #2A1607;
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(212, 175, 106, 0.35); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+.btn-ghost:hover { background: rgba(255,255,255,0.05); border-color: var(--color-accent-strong); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-accent-strong);
+  border: 1px solid var(--color-accent);
+}
+.btn-outline:hover { background: var(--color-accent-soft); }
+
+.btn-lg { padding: 1rem 2.2rem; font-size: 1rem; }
+.btn-sm { padding: 0.6rem 1.2rem; font-size: 0.85rem; }
+.btn-block { width: 100%; }
+.play-icon { font-size: 0.7rem; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(22, 11, 46, 0.75);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--color-border);
+  transition: background var(--dur-base) var(--ease);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem var(--space-md);
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.nav-brand-mark {
+  position: relative;
+  font-family: var(--font-zh);
+  color: var(--color-gold);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.nav-brand-accent { color: var(--color-accent-strong); }
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.nav-link {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  transition: color var(--dur-fast) var(--ease);
+}
+.nav-link:hover { color: var(--color-text); }
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  width: 28px;
+}
+.nav-toggle span {
+  display: block;
+  height: 2px;
+  background: var(--color-text);
+  border-radius: 2px;
+  transition: transform var(--dur-fast) var(--ease), opacity var(--dur-fast) var(--ease);
+}
+
+.hero { padding: calc(var(--space-2xl) + 2rem) 0 calc(var(--space-xl) + 1.5rem); overflow: hidden; }
+
+.hero-watermark {
+  position: absolute;
+  top: -6rem;
+  right: -3rem;
+  font-family: var(--font-zh);
+  font-size: min(40vw, 28rem);
+  line-height: 1;
+  color: var(--color-accent);
+  opacity: 0.07;
+  pointer-events: none;
+  user-select: none;
+}
+
+.hero-cloud {
+  position: absolute;
+  left: -6rem;
+  bottom: -4rem;
+  width: 420px;
+  height: 220px;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.hero-text { max-width: 620px; }
+
+.hero-trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-gold-strong);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  margin-bottom: var(--space-md);
+}
+
+.hero-headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5.2vw, 4.2rem);
+  font-weight: 600;
+  line-height: 1.12;
+  margin-bottom: var(--space-md);
+}
+
+.hero-tagline {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-gold-strong);
+  margin-bottom: var(--space-sm);
+}
+
+.hero-subheadline {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 540px;
+  margin-bottom: var(--space-lg);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.hero-community {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--color-text-faint);
+  font-size: 0.9rem;
+}
+
+.hero-trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.4rem;
+  margin-bottom: var(--space-lg);
+}
+
+.hero-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.hero-trust-item::before {
+  content: '✓';
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+.hero-checklist { margin-bottom: var(--space-md); }
+.hero-checklist li {
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: 0.98rem;
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+}
+.hero-checklist li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+.hero-photo-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-photo-frame {
+  position: relative;
+  width: 100%;
+  max-width: 437px;
+  border-radius: var(--radius-lg);
+}
+
+.hero-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+  display: block;
+}
+
+.hero-badge {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  color: var(--color-accent-strong);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.3);
+}
+
+.hero-badge-top { top: 14px; left: -20px; }
+.hero-badge-bottom { bottom: 14px; right: -20px; color: var(--color-gold-strong); }
+
+.seal-accent {
+  position: absolute;
+  width: 46px;
+  height: 46px;
+  border: 1.5px solid var(--color-gold);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-zh);
+  font-size: 1.3rem;
+  color: var(--color-gold);
+  opacity: 0.5;
+  transform: rotate(-6deg);
+}
+
+.pain-points-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.pain-point-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  font-size: 0.98rem;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.pain-point-icon { color: #E88A8A; flex-shrink: 0; }
+
+.roadmap-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.roadmap-step {
+  width: 100%;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.2rem;
+  text-align: center;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.roadmap-step.roadmap-final {
+  background: linear-gradient(135deg, var(--color-gold-strong), var(--color-gold));
+  color: #2A1607;
+  border-color: transparent;
+}
+
+.roadmap-arrow { color: var(--color-gold); font-size: 1.1rem; line-height: 1; }
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.course-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--dur-base) var(--ease), border-color var(--dur-base) var(--ease);
+}
+.course-card:hover { transform: translateY(-6px); border-color: var(--color-accent); }
+
+.course-card-step {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-gold);
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-border);
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: var(--space-sm);
+}
+
+.course-card-icon {
+  font-family: var(--font-zh);
+  font-size: 1.8rem;
+  color: var(--color-gold);
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-accent-soft);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-md);
+}
+
+.course-card-title { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; margin-bottom: var(--space-xs); }
+.course-card-desc { color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: var(--space-md); }
+.course-card-features { margin-bottom: var(--space-lg); flex-grow: 1; }
+.course-card-features li { position: relative; padding-left: 1.4rem; font-size: 0.9rem; color: var(--color-text); margin-bottom: 0.6rem; }
+.course-card-features li::before { content: '✓'; position: absolute; left: 0; color: var(--color-gold); font-weight: 700; }
+
+.more-paths-heading { text-align: center; margin-bottom: var(--space-md); }
+.more-paths-heading h3 { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; margin-bottom: 0.3rem; }
+.more-paths-heading p { color: var(--color-text-muted); font-size: 0.92rem; }
+
+.more-paths-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-sm);
+}
+
+.more-path-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-md) var(--space-sm);
+  text-align: center;
+  transition: border-color var(--dur-base) var(--ease), transform var(--dur-base) var(--ease);
+}
+.more-path-card:hover { border-color: var(--color-accent); transform: translateY(-3px); }
+
+.more-path-icon { font-family: var(--font-zh); font-size: 1.3rem; color: var(--color-gold); margin-bottom: 0.5rem; }
+.more-path-title { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.4rem; }
+.more-path-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  color: var(--color-text-faint);
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--color-border);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.courses-note { text-align: center; margin-top: var(--space-xl); color: var(--color-text-muted); font-size: 0.95rem; }
+
+.testimonials .container { margin-bottom: var(--space-md); }
+
+.testimonial-track {
+  display: flex;
+  gap: var(--space-md);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0 var(--space-md) var(--space-sm);
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-accent) transparent;
+}
+.testimonial-track::-webkit-scrollbar { height: 6px; }
+.testimonial-track::-webkit-scrollbar-thumb { background: var(--color-accent); border-radius: 4px; }
+
+.testimonial-card {
+  scroll-snap-align: start;
+  flex: 0 0 320px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.testimonial-quote-mark {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  color: var(--color-accent);
+  opacity: 0.35;
+  line-height: 1;
+  margin-bottom: 0.3rem;
+}
+
+.testimonial-stars { color: var(--color-gold); font-size: 0.85rem; margin-bottom: 0.6rem; }
+.testimonial-text { font-size: 0.98rem; color: var(--color-text); margin-bottom: var(--space-md); }
+.testimonial-footer { display: flex; align-items: center; gap: 0.6rem; }
+.testimonial-flag { font-size: 1.2rem; }
+.testimonial-name { font-size: 0.88rem; color: var(--color-text-muted); }
+
+.meet-teacher-inner {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.meet-teacher-photo { display: flex; flex-direction: column; align-items: center; }
+
+.meet-teacher-photo-frame { position: relative; width: 300px; border-radius: var(--radius-lg); }
+
+.teacher-portrait {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  display: block;
+  box-shadow: 0 24px 48px rgba(0,0,0,0.35);
+}
+
+.teacher-badge {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  color: var(--color-accent-strong);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.3);
+}
+.teacher-badge-top { top: -14px; left: -18px; }
+.teacher-badge-bottom { bottom: -14px; right: -18px; color: var(--color-gold-strong); }
+
+.teacher-trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: var(--space-md);
+  max-width: 300px;
+}
+
+.meet-teacher-intro { color: var(--color-text-muted); font-size: 1.02rem; margin-bottom: var(--space-md); max-width: 560px; }
+
+.teacher-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: var(--space-lg); }
+
+.teacher-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+}
+
+.youtube-section { text-align: center; }
+.youtube-inner { max-width: 620px; margin: 0 auto; position: relative; }
+
+.bamboo-texture {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.05;
+  background-image: repeating-linear-gradient(90deg, var(--color-gold) 0px, var(--color-gold) 2px, transparent 2px, transparent 40px);
+}
+
+.youtube-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto var(--space-md);
+  border-radius: 50%;
+  background: var(--color-accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold-strong);
+}
+
+.youtube-desc { color: var(--color-text-muted); font-size: 1.02rem; margin-bottom: var(--space-lg); }
+
+.email-capture {
+  text-align: center;
+  background: linear-gradient(180deg, var(--color-surface), var(--color-bg));
+}
+
+.email-capture-inner { max-width: 560px; margin: 0 auto; }
+
+.email-capture-form {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: var(--space-md);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.email-capture-input {
+  flex: 1 1 260px;
+  padding: 0.85rem 1.1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+}
+.email-capture-input::placeholder { color: var(--color-text-faint); }
+.email-capture-input:focus { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+
+.email-capture-note { margin-top: var(--space-sm); color: var(--color-text-faint); font-size: 0.82rem; }
+
+.why-us-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.why-us-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.why-us-card-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--color-gold-strong);
+  margin-bottom: 0.4rem;
+}
+
+.why-us-card-desc {
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+}
+
+.outcomes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.outcome-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.outcome-icon {
+  font-size: 1.5rem;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.outcome-text { font-size: 0.95rem; color: var(--color-text); }
+
+.free-trial-group { margin-bottom: var(--space-xl); }
+.free-trial-group:last-of-type { margin-bottom: var(--space-lg); }
+
+.free-trial-group-title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.free-trial-group-title-zh {
+  font-family: var(--font-zh);
+  font-size: 0.9rem;
+  color: var(--color-gold);
+  margin-bottom: 0.6rem;
+}
+
+.free-trial-group-desc { color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: var(--space-md); }
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.lesson-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--dur-base) var(--ease), border-color var(--dur-base) var(--ease);
+}
+.lesson-card:hover { transform: translateY(-4px); border-color: var(--color-accent); }
+
+.lesson-card-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--color-gold);
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-border);
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: var(--space-sm);
+}
+
+.lesson-title { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; margin-bottom: 0.15rem; }
+.lesson-title-zh { font-family: var(--font-zh); font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: var(--space-md); flex-grow: 1; }
+
+.btn-bilingual { flex-direction: column; gap: 0.1rem; line-height: 1.25; }
+.btn-bilingual .btn-zh { font-size: 0.72rem; font-family: var(--font-zh); opacity: 0.85; }
+
+.unlock-cta {
+  text-align: center;
+  background: linear-gradient(135deg, var(--color-surface-alt), var(--color-surface));
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl) var(--space-lg);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.unlock-cta-title-zh { font-family: var(--font-zh); font-size: 1rem; color: var(--color-gold); margin-bottom: var(--space-xs); }
+.unlock-cta-desc { color: var(--color-text-muted); font-size: 1rem; margin-bottom: 0.4rem; }
+.unlock-cta-desc-zh { color: var(--color-text-faint); font-size: 0.9rem; margin-bottom: var(--space-lg); }
+
+.ai-preview {
+  background: radial-gradient(ellipse at top right, var(--color-surface) 0%, var(--color-bg) 70%);
+}
+
+.ai-preview-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.ai-preview-features { margin-top: var(--space-md); }
+.ai-preview-features li {
+  position: relative;
+  padding-left: 1.6rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+.ai-preview-features li::before { content: '✓'; position: absolute; left: 0; color: var(--color-gold); font-weight: 700; }
+
+.ai-preview-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 220px;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  font-size: 4rem;
+}
+
+.ai-tutor-mini {
+  max-width: 460px;
+  margin: 0 auto var(--space-lg);
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.1rem;
+  font-size: 0.88rem;
+  color: var(--color-accent-strong);
+}
+
+.pricing-card {
+  max-width: 460px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, var(--color-surface-alt), var(--color-surface));
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl) var(--space-lg);
+  text-align: center;
+  position: relative;
+}
+
+.pricing-offer-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-gold);
+  color: #2A1607;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.pricing-best-value {
+  display: inline-block;
+  color: var(--color-gold-strong);
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+}
+
+.pricing-card-title { font-family: var(--font-display); font-size: 1.4rem; margin-bottom: var(--space-sm); }
+
+.pricing-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+.pricing-original-price {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--color-text-faint);
+  text-decoration: line-through;
+}
+
+.pricing-card-price { font-family: var(--font-display); font-size: 3.2rem; font-weight: 700; color: var(--color-gold-strong); }
+.price-currency { font-size: 1.4rem; vertical-align: super; }
+.pricing-save-badge {
+  display: inline-block;
+  color: var(--color-gold);
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-top: 0.3rem;
+}
+
+.pricing-card-tagline { color: var(--color-text-muted); font-size: 0.95rem; margin: var(--space-xs) 0 var(--space-lg); }
+.pricing-features { text-align: left; margin-bottom: var(--space-lg); }
+.pricing-features li { position: relative; padding-left: 1.6rem; margin-bottom: 0.75rem; font-size: 0.95rem; }
+.pricing-features li::before { content: '✓'; position: absolute; left: 0; color: var(--color-gold); font-weight: 700; }
+
+.pricing-guarantee {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: var(--space-md);
+  padding: 0.7rem 1rem;
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  color: var(--color-gold-strong);
+  font-weight: 600;
+}
+
+.pricing-guarantee-icon { font-size: 1.1rem; }
+
+.pricing-trust-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: var(--space-md);
+  font-size: 0.78rem;
+  color: var(--color-text-faint);
+}
+
+.faq-list { max-width: 720px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid var(--color-border); }
+.faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) 0;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-text);
+  text-align: left;
+}
+.faq-icon { font-size: 1.4rem; color: var(--color-gold); transition: transform var(--dur-base) var(--ease); flex-shrink: 0; margin-left: var(--space-sm); }
+.faq-item.active .faq-icon { transform: rotate(45deg); }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height var(--dur-base) var(--ease), padding var(--dur-base) var(--ease); color: var(--color-text-muted); font-size: 0.95rem; }
+.faq-item.active .faq-answer { padding-bottom: var(--space-md); }
+
+.final-cta {
+  text-align: center;
+  background: linear-gradient(135deg, var(--color-surface-alt), var(--color-bg));
+}
+
+.final-cta-inner { max-width: 620px; margin: 0 auto; }
+.final-cta-desc { color: var(--color-text-muted); font-size: 1.05rem; margin-bottom: var(--space-lg); }
+
+.ai-tutor { text-align: center; background: radial-gradient(ellipse at center, var(--color-surface) 0%, var(--color-bg) 70%); }
+.ai-tutor-inner { max-width: 620px; margin: 0 auto; }
+.ai-tutor-badge {
+  display: inline-block;
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  margin-bottom: var(--space-md);
+}
+.ai-tutor-desc { color: var(--color-text-muted); font-size: 1.02rem; margin-top: var(--space-sm); }
+
+.site-footer { border-top: 1px solid var(--color-border); padding-top: var(--space-xl); background: var(--color-bg-alt); }
+.footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--space-lg); padding-bottom: var(--space-xl); }
+.footer-brand .nav-brand-text, .footer-brand .nav-brand-mark { display: inline; }
+.footer-tagline { color: var(--color-text-faint); font-size: 0.9rem; margin-top: var(--space-sm); max-width: 280px; }
+.footer-links { display: flex; gap: var(--space-2xl); }
+.footer-col-title { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-faint); margin-bottom: var(--space-sm); }
+.footer-col a { display: block; color: var(--color-text-muted); font-size: 0.92rem; margin-bottom: 0.6rem; transition: color var(--dur-fast) var(--ease); }
+.footer-col a:hover { color: var(--color-text); }
+.footer-bottom { border-top: 1px solid var(--color-border); padding: var(--space-md); text-align: center; font-size: 0.85rem; color: var(--color-text-faint); }
+
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 960px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-photo-wrap { margin-top: var(--space-lg); }
+  .pain-points-grid { grid-template-columns: 1fr; }
+  .course-grid { grid-template-columns: 1fr; }
+  .lesson-grid { grid-template-columns: 1fr; }
+  .ai-preview-inner { grid-template-columns: 1fr; }
+  .more-paths-grid { grid-template-columns: repeat(2, 1fr); }
+  .why-us-grid { grid-template-columns: repeat(2, 1fr); }
+  .outcomes-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-links { gap: var(--space-lg); }
+  .meet-teacher-inner { grid-template-columns: 1fr; text-align: center; }
+  .teacher-tags { justify-content: center; }
+  .meet-teacher-intro { margin-left: auto; margin-right: auto; }
+  .meet-teacher-photo-frame { margin: 20px 24px; }
+}
+
+@media (max-width: 720px) {
+  .nav-toggle { display: flex; }
+  .nav-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    background: var(--color-bg-alt);
+    border-bottom: 1px solid var(--color-border);
+    padding: var(--space-sm) var(--space-md);
+    gap: var(--space-sm);
+    transform: translateY(-140%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform var(--dur-base) var(--ease), opacity var(--dur-base) var(--ease);
+  }
+  .nav-menu.is-open { transform: translateY(0); opacity: 1; pointer-events: auto; }
+  .nav-menu .btn { width: 100%; }
+  .hero-watermark { font-size: 60vw; top: -3rem; right: -4rem; }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .btn { width: 100%; }
+  .hero-photo-frame { max-width: 322px; }
+  .more-paths-grid { grid-template-columns: 1fr 1fr; }
+  .footer-inner { flex-direction: column; }
+}
+
+@media (max-width: 480px) {
+  section { padding: var(--space-xl) 0; }
+  .pricing-card { padding: var(--space-lg) var(--space-sm); }
+  .pricing-card-price { font-size: 2.6rem; }
+  .more-paths-grid { grid-template-columns: 1fr; }
+  .why-us-grid { grid-template-columns: 1fr; }
+  .outcomes-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="site-header">
+  <nav class="nav container" aria-label="Primary navigation">
+    <a href="#hero" class="nav-brand">
+      <span class="nav-brand-mark" lang="zh">学</span>
+      <span class="nav-brand-text">Mandarin<span class="nav-brand-accent">Path</span></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#courses" class="nav-link">Courses</a></li>
+      <li><a href="#free-lessons" class="nav-link">Free Lessons</a></li>
+      <li><a href="#pricing" class="nav-link">Pricing</a></li>
+      <li><a href="#faq" class="nav-link">FAQ</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="/login" class="nav-link">Login</a></li>
+      <li><a href="#free-trial" class="btn btn-outline btn-sm">Start Learning for Free</a></li>
+      <li><a href="#pricing" class="btn btn-primary btn-sm">Start Your Chinese Journey</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="hero">
+    <div class="hero-watermark" aria-hidden="true" lang="zh">学</div>
+    <svg class="hero-cloud" viewBox="0 0 420 220" aria-hidden="true">
+      <path d="M40 150 Q20 110 60 100 Q60 70 100 75 Q115 45 150 60 Q185 45 200 75 Q235 70 235 100 Q270 105 255 140 Q265 165 235 165 L60 165 Q30 165 40 150Z" fill="none" stroke="#D4AF6A" stroke-width="2"/>
+    </svg>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="hero-trust-badge">🌱 Growing Global Chinese Learning Community</span>
+        <h1 class="hero-headline">Speak Real Chinese <span class="text-accent">With Confidence</span></h1>
+        <p class="hero-tagline">From Zero Knowledge to Real Chinese Conversations, Step by Step.</p>
+        <p class="hero-subheadline">Most Chinese courses only teach grammar and vocabulary — but real communication means you can understand what's said, say what you mean, and have the courage to speak up. This course is designed by a native Chinese teacher to help you learn Chinese for real situations: travel, daily life, shopping and restaurants.</p>
+        <ul class="hero-checklist">
+          <li>Designed for complete beginners with zero Chinese background</li>
+          <li>Learn real, everyday Chinese expressions</li>
+          <li>Standard pronunciation from a native Chinese teacher</li>
+          <li>Learn anytime on your phone or computer</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary btn-lg">Start Your Chinese Journey</a>
+          <a href="#free-lessons" class="btn btn-ghost btn-lg" id="watch-lesson-btn"><span class="play-icon" aria-hidden="true">►</span> Watch Free Lessons</a>
+        </div>
+        <p class="hero-community">🌏 Learners joining from around the world, every week</p>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-frame">
+          <img src="assets/images/teacher-portrait.jpg" alt="Portrait of Easona, your Chinese teacher" class="hero-photo">
+          <span class="hero-badge hero-badge-top">⭐ Native Chinese Teacher</span>
+          <span class="hero-badge hero-badge-bottom">🎓 Practical Chinese Focus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pain-points" id="pain-points">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">痛点</p>
+      <h2 class="section-title">Why Most People Fail to Learn Chinese</h2>
+      <p class="section-subtitle">Many beginners quit because:</p>
+      <div class="pain-points-grid">
+        <div class="pain-point-card"><span class="pain-point-icon" aria-hidden="true">❌</span><span>They memorize words but cannot speak</span></div>
+        <div class="pain-point-card"><span class="pain-point-icon" aria-hidden="true">❌</span><span>They study grammar but freeze in conversations</span></div>
+        <div class="pain-point-card"><span class="pain-point-icon" aria-hidden="true">❌</span><span>They don't know how to pronounce Chinese correctly</span></div>
+        <div class="pain-point-card"><span class="pain-point-icon" aria-hidden="true">❌</span><span>They don't have a clear learning path</span></div>
+      </div>
+
+      <p class="section-eyebrow" lang="zh">路线图</p>
+      <h2 class="section-title">MandarinPath Gives You A Clear Roadmap</h2>
+      <div class="roadmap-flow">
+        <div class="roadmap-step">Pinyin Foundation</div>
+        <span class="roadmap-arrow" aria-hidden="true">↓</span>
+        <div class="roadmap-step">Essential Vocabulary</div>
+        <span class="roadmap-arrow" aria-hidden="true">↓</span>
+        <div class="roadmap-step">Real-Life Conversations</div>
+        <span class="roadmap-arrow" aria-hidden="true">↓</span>
+        <div class="roadmap-step roadmap-final">Confident Chinese Speaking</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="courses" id="courses">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">课程</p>
+      <h2 class="section-title">Your Chinese Learning Journey</h2>
+      <p class="section-subtitle">Starting from pinyin, then vocabulary, then real conversations — building your Chinese ability step by step.</p>
+
+      <div class="course-grid">
+        <article class="course-card">
+          <span class="course-card-step">STEP 1</span>
+          <div class="course-card-icon" aria-hidden="true">拼</div>
+          <h3 class="course-card-title">Chinese Pronunciation Foundation</h3>
+          <p class="course-card-desc">The most important first step in learning Chinese.</p>
+          <ul class="course-card-features">
+            <li>The four tones</li>
+            <li>Pinyin rules</li>
+            <li>Correct pronunciation techniques</li>
+            <li>Common pronunciation mistakes to avoid</li>
+          </ul>
+          <a href="#pricing" class="btn btn-outline btn-block">Start Your Chinese Journey</a>
+        </article>
+
+        <article class="course-card">
+          <span class="course-card-step">STEP 2</span>
+          <div class="course-card-icon" aria-hidden="true">词</div>
+          <h3 class="course-card-title">Everyday Life Vocabulary</h3>
+          <p class="course-card-desc">Learn the Chinese most commonly used by foreigners living in China.</p>
+          <ul class="course-card-features">
+            <li>Family</li>
+            <li>Food</li>
+            <li>Time</li>
+            <li>Shopping</li>
+            <li>Transportation</li>
+            <li>Everyday expressions</li>
+          </ul>
+          <a href="#pricing" class="btn btn-outline btn-block">Start Your Chinese Journey</a>
+        </article>
+
+        <article class="course-card">
+          <span class="course-card-step">STEP 3</span>
+          <div class="course-card-icon" aria-hidden="true">话</div>
+          <h3 class="course-card-title">Real Chinese Communication</h3>
+          <p class="course-card-desc">Apply what you've learned to real-life situations.</p>
+          <ul class="course-card-features">
+            <li>Ordering at restaurants</li>
+            <li>Hotel check-in</li>
+            <li>Travel communication</li>
+            <li>Shopping conversations</li>
+            <li>Everyday small talk</li>
+          </ul>
+          <a href="#pricing" class="btn btn-outline btn-block">Start Your Chinese Journey</a>
+        </article>
+      </div>
+
+      <div class="more-paths-heading">
+        <h3>More Chinese Courses Coming Soon</h3>
+        <p>New courses are added every month. Lifetime members receive every future course for free.</p>
+      </div>
+
+      <div class="more-paths-grid">
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">字</div><div class="more-path-title">Chinese Characters</div><span class="more-path-tag">Coming soon</span></div>
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">法</div><div class="more-path-title">Grammar</div><span class="more-path-tag">Coming soon</span></div>
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">听</div><div class="more-path-title">Listening Practice</div><span class="more-path-tag">Coming soon</span></div>
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">说</div><div class="more-path-title">Speaking Practice</div><span class="more-path-tag">Coming soon</span></div>
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">游</div><div class="more-path-title">Travel Chinese</div><span class="more-path-tag">Coming soon</span></div>
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">餐</div><div class="more-path-title">Restaurant Chinese</div><span class="more-path-tag">Coming soon</span></div>
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">购</div><div class="more-path-title">Shopping Chinese</div><span class="more-path-tag">Coming soon</span></div>
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">商</div><div class="more-path-title">Business Chinese</div><span class="more-path-tag">Coming soon</span></div>
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">化</div><div class="more-path-title">Chinese Culture</div><span class="more-path-tag">Coming soon</span></div>
+        <div class="more-path-card"><div class="more-path-icon" lang="zh">事</div><div class="more-path-title">Chinese Stories</div><span class="more-path-tag">Coming soon</span></div>
+      </div>
+
+      <p class="courses-note">🌱 New lessons are added regularly. Lifetime members receive all future updates for free.</p>
+    </div>
+  </section>
+
+  <section class="free-trial" id="free-trial">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">免费试听课程</p>
+      <h2 class="section-title">Free Trial Lessons</h2>
+      <p class="section-subtitle">Try real lessons for free before you commit to the full course.</p>
+
+      <div class="free-trial-group">
+        <h3 class="free-trial-group-title">Pinyin Course</h3>
+        <p class="free-trial-group-title-zh" lang="zh">拼音课程</p>
+        <p class="free-trial-group-desc">Learn the foundation of Chinese pronunciation. <span lang="zh">学习中文发音基础。</span></p>
+
+        <div class="lesson-grid">
+          <div class="lesson-card">
+            <span class="lesson-card-tag">LESSON 1</span>
+            <h4 class="lesson-title">Chinese Tones</h4>
+            <p class="lesson-title-zh" lang="zh">中文四声</p>
+            <a href="lesson1/index.html" class="btn btn-outline btn-block btn-bilingual">
+              <span class="btn-en">Start Lesson</span><span class="btn-zh" lang="zh">开始学习</span>
+            </a>
+          </div>
+          <div class="lesson-card">
+            <span class="lesson-card-tag">LESSON 2</span>
+            <h4 class="lesson-title">Initials and Finals</h4>
+            <p class="lesson-title-zh" lang="zh">声母和韵母</p>
+            <a href="lesson2/index.html" class="btn btn-outline btn-block btn-bilingual">
+              <span class="btn-en">Start Lesson</span><span class="btn-zh" lang="zh">开始学习</span>
+            </a>
+          </div>
+          <div class="lesson-card">
+            <span class="lesson-card-tag">LESSON 3</span>
+            <h4 class="lesson-title">Basic Pinyin Practice</h4>
+            <p class="lesson-title-zh" lang="zh">拼音基础练习</p>
+            <a href="lesson3/index.html" class="btn btn-outline btn-block btn-bilingual">
+              <span class="btn-en">Start Lesson</span><span class="btn-zh" lang="zh">开始学习</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="free-trial-group">
+        <h3 class="free-trial-group-title">Beginner Vocabulary Course</h3>
+        <p class="free-trial-group-title-zh" lang="zh">初级词汇课程</p>
+        <p class="free-trial-group-desc">Learn useful Chinese words for daily communication. <span lang="zh">学习日常交流中的实用中文词汇。</span></p>
+
+        <div class="lesson-grid">
+          <div class="lesson-card">
+            <span class="lesson-card-tag">LESSON 1</span>
+            <h4 class="lesson-title">Greetings</h4>
+            <p class="lesson-title-zh" lang="zh">问候语</p>
+            <a href="vocabulary1/index.html" class="btn btn-outline btn-block btn-bilingual">
+              <span class="btn-en">Start Lesson</span><span class="btn-zh" lang="zh">开始学习</span>
+            </a>
+          </div>
+          <div class="lesson-card">
+            <span class="lesson-card-tag">LESSON 2</span>
+            <h4 class="lesson-title">Family</h4>
+            <p class="lesson-title-zh" lang="zh">家庭成员</p>
+            <a href="vocabulary2/index.html" class="btn btn-outline btn-block btn-bilingual">
+              <span class="btn-en">Start Lesson</span><span class="btn-zh" lang="zh">开始学习</span>
+            </a>
+          </div>
+          <div class="lesson-card">
+            <span class="lesson-card-tag">LESSON 3</span>
+            <h4 class="lesson-title">Numbers and Time</h4>
+            <p class="lesson-title-zh" lang="zh">数字和时间</p>
+            <a href="vocabulary3/index.html" class="btn btn-outline btn-block btn-bilingual">
+              <span class="btn-en">Start Lesson</span><span class="btn-zh" lang="zh">开始学习</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="unlock-cta">
+        <h2 class="section-title">Unlock Full Chinese Course</h2>
+        <p class="unlock-cta-title-zh" lang="zh">解锁完整中文课程</p>
+        <p class="unlock-cta-desc">Continue your Chinese learning journey with complete lessons, vocabulary, conversations and practice materials.</p>
+        <p class="unlock-cta-desc-zh" lang="zh">继续学习完整中文课程，包括词汇、会话和练习内容。</p>
+        <a href="#pricing" class="btn btn-primary btn-lg btn-bilingual">
+          <span class="btn-en">Get Full Access</span><span class="btn-zh" lang="zh">购买完整课程</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ai-preview" id="ai-preview">
+    <div class="container ai-preview-inner">
+      <div>
+        <p class="section-eyebrow" lang="zh">未来</p>
+        <h2 class="section-title">Your Future AI Chinese Speaking Partner</h2>
+        <p class="section-subtitle">Practice Chinese anytime with an AI tutor designed to help you improve faster.</p>
+        <ul class="ai-preview-features">
+          <li>Practice conversations anytime</li>
+          <li>Improve pronunciation</li>
+          <li>Get instant feedback</li>
+          <li>Personalized learning experience</li>
+        </ul>
+      </div>
+      <div class="ai-preview-visual" aria-hidden="true">🤖</div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">评价</p>
+      <h2 class="section-title">Real Feedback From Our Students</h2>
+      <p class="section-subtitle">Real feedback from our growing YouTube community.</p>
+    </div>
+    <div class="testimonial-track">
+
+      <blockquote class="testimonial-card">
+        <span class="testimonial-quote-mark" aria-hidden="true">&#8220;</span>
+        <span class="testimonial-stars">★★★★★</span>
+        <p class="testimonial-text">I used to be scared of Chinese tones — now I finally understand how to pronounce them correctly.</p>
+        <footer class="testimonial-footer"><span class="testimonial-flag" aria-hidden="true">🇺🇸</span><span class="testimonial-name">Mike T. · USA</span></footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card">
+        <span class="testimonial-quote-mark" aria-hidden="true">&#8220;</span>
+        <span class="testimonial-stars">★★★★★</span>
+        <p class="testimonial-text">This isn't just vocabulary — it's the Chinese people actually use in real life.</p>
+        <footer class="testimonial-footer"><span class="testimonial-flag" aria-hidden="true">🇬🇧</span><span class="testimonial-name">James O. · UK</span></footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card">
+        <span class="testimonial-quote-mark" aria-hidden="true">&#8220;</span>
+        <span class="testimonial-stars">★★★★★</span>
+        <p class="testimonial-text">I took these lessons before my trip to China, and they helped so much.</p>
+        <footer class="testimonial-footer"><span class="testimonial-flag" aria-hidden="true">🇦🇺</span><span class="testimonial-name">Emily R. · Australia</span></footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card">
+        <span class="testimonial-quote-mark" aria-hidden="true">&#8220;</span>
+        <span class="testimonial-stars">★★★★★</span>
+        <p class="testimonial-text">Clear, structured, and worth every dollar.</p>
+        <footer class="testimonial-footer"><span class="testimonial-flag" aria-hidden="true">🇨🇦</span><span class="testimonial-name">Daniel K. · Canada</span></footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card">
+        <span class="testimonial-quote-mark" aria-hidden="true">&#8220;</span>
+        <span class="testimonial-stars">★★★★★</span>
+        <p class="testimonial-text">First Chinese course that actually stuck for me.</p>
+        <footer class="testimonial-footer"><span class="testimonial-flag" aria-hidden="true">🇮🇪</span><span class="testimonial-name">Niamh C. · Ireland</span></footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card">
+        <span class="testimonial-quote-mark" aria-hidden="true">&#8220;</span>
+        <span class="testimonial-stars">★★★★★</span>
+        <p class="testimonial-text">Simple, practical, and easy to follow.</p>
+        <footer class="testimonial-footer"><span class="testimonial-flag" aria-hidden="true">🇳🇿</span><span class="testimonial-name">Olivia P. · New Zealand</span></footer>
+      </blockquote>
+
+    </div>
+  </section>
+
+  <section class="meet-teacher" id="about">
+    <div class="container meet-teacher-inner">
+      <div class="meet-teacher-photo">
+        <div class="meet-teacher-photo-frame">
+          <img src="assets/images/teacher-portrait.jpg" alt="Portrait of Easona, your Chinese teacher" class="teacher-portrait">
+          <span class="teacher-badge teacher-badge-top">⭐ Native Chinese Teacher</span>
+          <span class="teacher-badge teacher-badge-bottom">🎥 YouTube Creator</span>
+        </div>
+        <div class="teacher-trust-row">
+          <span class="teacher-tag">⭐ Native Chinese Teacher</span>
+          <span class="teacher-tag">🎥 YouTube Teaching Creator</span>
+          <span class="teacher-tag">🌍 Helping Learners Worldwide</span>
+        </div>
+      </div>
+
+      <div class="meet-teacher-content">
+        <p class="section-eyebrow" lang="zh">导师</p>
+        <h2 class="section-title">Meet Your Chinese Teacher</h2>
+        <p class="meet-teacher-intro">Hi, I'm Easona, the founder of MandarinPath.</p>
+        <p class="meet-teacher-intro">I created this course because I noticed that many learners study Chinese for years, yet still don't feel confident speaking it. It's not because they didn't try hard enough — it's because most courses focus only on exams and grammar.</p>
+        <p class="meet-teacher-intro">Chinese should be a tool for communication, not just a subject to memorize. My goal is simple: help every beginner learn real, practical Chinese in a simple, usable way.</p>
+
+        <div class="teacher-tags">
+          <span class="teacher-tag">Founder of MandarinPath</span>
+          <span class="teacher-tag">Chinese Teacher</span>
+          <span class="teacher-tag">YouTube Creator</span>
+        </div>
+
+        <a href="https://www.youtube.com/@Chinese1Minute" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Watch Free Lessons on YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="youtube-section" id="free-lessons">
+    <div class="bamboo-texture" aria-hidden="true"></div>
+    <div class="container youtube-inner">
+      <div class="youtube-icon" aria-hidden="true">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M9 8L16 12L9 16V8Z" fill="#E4C688"/><rect x="2" y="5" width="20" height="14" rx="4" stroke="#E4C688" stroke-width="1.5"/></svg>
+      </div>
+      <span class="hero-trust-badge">100+ Free Chinese Lessons Available</span>
+      <p class="section-eyebrow" lang="zh">视频</p>
+      <h2 class="section-title">Learn With Me Before Joining</h2>
+      <p class="youtube-desc">Watch free Chinese lessons on YouTube and experience our teaching style before joining the complete course.</p>
+      <a href="https://www.youtube.com/@Chinese1Minute" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Watch Free Chinese Lessons</a>
+    </div>
+  </section>
+
+  <section class="email-capture" id="email-capture">
+    <div class="container email-capture-inner">
+      <p class="section-eyebrow" lang="zh">订阅</p>
+      <h2 class="section-title">Get Free Chinese Lessons</h2>
+      <p class="section-subtitle" style="margin-left:auto;margin-right:auto;">Join thousands of learners receiving practical Chinese lessons.</p>
+      <form class="email-capture-form" onsubmit="return false;">
+        <input type="email" class="email-capture-input" placeholder="Enter your email address" required aria-label="Email address">
+        <button type="submit" class="btn btn-primary btn-lg">Get Free Lessons</button>
+      </form>
+      <p class="email-capture-note">No spam. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">优势</p>
+      <h2 class="section-title">Why Choose MandarinPath?</h2>
+      <div class="why-us-grid">
+        <div class="why-us-card">
+          <p class="why-us-card-title">✓ Practical Chinese</p>
+          <p class="why-us-card-desc">Learn the Chinese people actually use in daily life, not complicated textbook language.</p>
+        </div>
+        <div class="why-us-card">
+          <p class="why-us-card-title">✓ Native Chinese Pronunciation</p>
+          <p class="why-us-card-desc">Hear the most natural native Chinese pronunciation.</p>
+        </div>
+        <div class="why-us-card">
+          <p class="why-us-card-title">✓ Real-Life Scenario Teaching</p>
+          <p class="why-us-card-desc">Learn practical communication for travel, restaurants, shopping and more.</p>
+        </div>
+        <div class="why-us-card">
+          <p class="why-us-card-title">✓ Beginner Friendly</p>
+          <p class="why-us-card-desc">No prior Chinese knowledge needed to get started.</p>
+        </div>
+        <div class="why-us-card">
+          <p class="why-us-card-title">✓ Flexible Learning</p>
+          <p class="why-us-card-desc">Learn at your own pace, whenever it suits you.</p>
+        </div>
+        <div class="why-us-card">
+          <p class="why-us-card-title">✓ Continuously Updated</p>
+          <p class="why-us-card-desc">More course content added over time, at no extra cost.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="outcomes" id="outcomes">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">成果</p>
+      <h2 class="section-title">After This Course, You'll Be Able To:</h2>
+      <p class="section-subtitle">Real, practical Chinese speaking practice for everyday situations.</p>
+      <div class="outcomes-grid">
+        <div class="outcome-card"><span class="outcome-icon" aria-hidden="true">👋</span><span class="outcome-text">Introduce yourself in Chinese</span></div>
+        <div class="outcome-card"><span class="outcome-icon" aria-hidden="true">🍜</span><span class="outcome-text">Order food in Chinese</span></div>
+        <div class="outcome-card"><span class="outcome-icon" aria-hidden="true">🏨</span><span class="outcome-text">Book a hotel in Chinese</span></div>
+        <div class="outcome-card"><span class="outcome-icon" aria-hidden="true">🛒</span><span class="outcome-text">Shop and communicate in Chinese</span></div>
+        <div class="outcome-card"><span class="outcome-icon" aria-hidden="true">🗺️</span><span class="outcome-text">Ask for directions in Chinese</span></div>
+        <div class="outcome-card"><span class="outcome-icon" aria-hidden="true">💬</span><span class="outcome-text">Have simple everyday conversations</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">价格</p>
+      <h2 class="section-title">Pay Once, Learn Forever</h2>
+      <p class="section-subtitle" style="margin-left:auto;margin-right:auto;">One payment for lifetime access to all Chinese learning resources.</p>
+
+      <div class="ai-tutor-mini">🤖 <span>Lifetime members automatically get free access to the AI Tutor the moment it launches — no extra cost, ever.</span></div>
+
+      <div class="pricing-card">
+        <span class="pricing-offer-badge">$39 Early Bird Price</span>
+        <div class="pricing-card-header">
+          <span class="pricing-best-value">⭐ Best Value</span>
+          <h3 class="pricing-card-title">Lifetime Membership</h3>
+          <div class="pricing-price-row">
+            <span class="pricing-original-price">US$99</span>
+            <p class="pricing-card-price"><span class="price-currency">US$</span>39</p>
+          </div>
+          <p class="pricing-save-badge">You Save 60%</p>
+          <p class="pricing-card-tagline">One-Time Payment</p>
+        </div>
+
+        <ul class="pricing-features">
+          <li>Complete Beginner Chinese Course</li>
+          <li>Pinyin, Vocabulary &amp; Conversation Training</li>
+          <li>Native Chinese Audio</li>
+          <li>Downloadable Learning Materials</li>
+          <li>Free Access to Future Course Updates</li>
+          <li>Future AI Chinese Tutor Access</li>
+          <li>30-Day Money-Back Guarantee</li>
+        </ul>
+
+        <!-- CHECKOUT PLACEHOLDER: course is still in development, no live payment yet.
+             When ready to sell, replace href below with the real checkout URL (e.g. Stripe Payment Link). -->
+        <a href="#email-capture" id="checkout-cta" class="btn btn-primary btn-block btn-lg">Join Early Access</a>
+
+        <div class="pricing-guarantee">
+          <span class="pricing-guarantee-icon" aria-hidden="true">🛡️</span>
+          <span>30-Day Money-Back Guarantee — try it risk-free.</span>
+        </div>
+
+        <p class="email-capture-note">No monthly subscription. No hidden fees. Pay once and learn forever.</p>
+
+        <div class="pricing-trust-row">
+          <span>🔒 Secure Checkout</span>
+          <span>⚡ Instant Access</span>
+          <span>🛡️ 30-Day Guarantee</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">问答</p>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Who is this course for?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>This course is designed for complete beginners, especially English speakers who have never studied Chinese before and want a clear, structured path from zero to real conversations.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Do I need any Chinese knowledge?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>No prior knowledge is required. We start from pinyin and tones, the very foundation of Chinese pronunciation, and build up from there.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Is this lifetime access?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>Yes. A single payment gives you lifetime access to the course, including everything added to it in the future.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Will new lessons be free?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>Yes. This course is actively growing, and all new lessons across every learning path are included at no extra cost for lifetime members.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">When will AI Tutor launch?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>AI Tutor is currently under development. There's no fixed release date yet, but lifetime members will automatically get access the moment it launches.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Is this suitable for complete beginners?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>Yes. MandarinPath is built specifically for people starting from zero, with no prior Chinese knowledge required.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can I learn on my phone?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>Yes. The course works on both mobile and desktop, so you can study on the go or from your computer at home.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How long is each lesson?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>Most lessons are bite-sized, around 10 to 15 minutes, so you can make steady progress even on a busy schedule.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can I download learning materials?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>Yes. Lifetime access includes downloadable resources you can review offline alongside the lessons.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Will new lessons be added?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>Yes. New courses and lessons are added every month, and lifetime members receive every future addition for free.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How do I contact support?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer"><p>You can reach out anytime at guanhaiyan390@gmail.com and we'll get back to you as soon as possible.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ai-tutor" id="ai-tutor">
+    <div class="container ai-tutor-inner">
+      <span class="ai-tutor-badge">🚧 Under Development</span>
+      <h2 class="section-title">Your Personal AI Chinese Tutor</h2>
+      <p class="ai-tutor-desc">We're building an AI Tutor to give you real-time conversation practice, instant corrections and personalized review — available in a future update. Lifetime members receive access automatically, at no extra cost, the moment it launches.</p>
+    </div>
+  </section>
+
+  <section class="final-cta" id="final-cta">
+    <div class="container final-cta-inner">
+      <h2 class="section-title">Start Your Chinese Journey Today</h2>
+      <p class="final-cta-desc">Whether you want to travel to China, make Chinese friends, or explore Chinese culture, MandarinPath will help you build real Chinese communication skills, step by step.</p>
+      <a href="#pricing" class="btn btn-primary btn-lg">Start Learning Now</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="nav-brand-mark" lang="zh">学</span>
+      <span class="nav-brand-text">Mandarin<span class="nav-brand-accent">Path</span></span>
+      <p class="footer-tagline">A growing library of practical Chinese lessons for English-speaking beginners.</p>
+    </div>
+
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4 class="footer-col-title">Quick Links</h4>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#free-lessons">Free Lessons</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms</a>
+        <a href="/refund-policy">Refund Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Connect</h4>
+        <a href="/contact">Contact</a>
+        <a href="https://www.youtube.com/@Chinese1Minute" target="_blank" rel="noopener">YouTube</a>
+        <a href="mailto:guanhaiyan390@gmail.com">Email</a>
+        <a href="#">Instagram (Coming Soon)</a>
+        <a href="#">TikTok (Coming Soon)</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; <span id="current-year"></span> MandarinPath. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  initMobileNav();
+  initStickyHeader();
+  initFaqAccordion();
+  initScrollReveal();
+  initFooterYear();
+});
+
+function initMobileNav() {
+  var toggle = document.getElementById('nav-toggle');
+  var menu = document.getElementById('nav-menu');
+  if (!toggle || !menu) return;
+  toggle.addEventListener('click', function () {
+    var isOpen = menu.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+  });
+  menu.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      menu.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+
+function initStickyHeader() {
+  var header = document.getElementById('site-header');
+  if (!header) return;
+  var onScroll = function () {
+    header.style.boxShadow = window.scrollY > 12 ? '0 8px 24px rgba(0,0,0,0.25)' : 'none';
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+}
+
+function initFaqAccordion() {
+  var items = document.querySelectorAll('.faq-item');
+  items.forEach(function (item) {
+    var question = item.querySelector('.faq-question');
+    var answer = item.querySelector('.faq-answer');
+    if (!question || !answer) return;
+    answer.style.maxHeight = '0px';
+    question.addEventListener('click', function () {
+      var isActive = item.classList.contains('active');
+      items.forEach(function (other) {
+        if (other !== item) {
+          other.classList.remove('active');
+          other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+          other.querySelector('.faq-answer').style.maxHeight = '0px';
+        }
+      });
+      if (isActive) {
+        item.classList.remove('active');
+        question.setAttribute('aria-expanded', 'false');
+        answer.style.maxHeight = '0px';
+      } else {
+        item.classList.add('active');
+        question.setAttribute('aria-expanded', 'true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+}
+
+function initScrollReveal() {
+  var targets = document.querySelectorAll('.course-card, .testimonial-card, .pricing-card, .section-title, .more-path-card, .why-us-card, .outcome-card, .pain-point-card, .lesson-card');
+  targets.forEach(function (el) { el.classList.add('reveal'); });
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  targets.forEach(function (el) { observer.observe(el); });
+}
+
+function initFooterYear() {
+  var yearEl = document.getElementById('current-year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
