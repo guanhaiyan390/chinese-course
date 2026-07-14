@@ -1,168 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lesson 1 — Understanding Tones | Mandarin Chinese</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 1: Introduction to Pinyin &amp; The Four Tones | MandarinPath</title>
+<meta name="description" content="Learn what Chinese Pinyin is and master the four Chinese tones with audio, examples and a quick quiz.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="app">
 
-  <div class="top-bar">
-    <div>
-      <div class="lesson-tag">Mandarin Chinese · Lesson 1</div>
-      <div class="lesson-title">Understanding Tones</div>
+<header class="lesson-header">
+  <div class="lesson-header-row">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Courses</a><span class="sep">/</span>
+      <a href="../index.html#free-trial">Pinyin Foundation</a><span class="sep">/</span>
+      <span class="current">Lesson 1</span>
+    </nav>
+
+    <div class="lesson-progress">
+      <div class="lesson-progress-track">
+        <div class="lesson-progress-fill" id="lesson-progress-fill"></div>
+      </div>
+      <span class="lesson-progress-label" id="lesson-progress-label">0%</span>
     </div>
-    <i class="ti ti-language" aria-hidden="true"></i>
+
+    <a href="../index.html#free-trial" class="back-to-course">← Back to course</a>
   </div>
+</header>
 
-  <div class="progress-wrap">
-    <div class="prog-labels">
-      <span>Lesson progress</span>
-      <span id="prog-pct">0%</span>
+<main class="lesson-content">
+
+  <!-- Section 1: Welcome -->
+  <section class="lesson-hero" id="welcome">
+    <div class="container">
+      <span class="lesson-hero-badge">Pinyin Foundation · Lesson 1</span>
+      <h1 class="lesson-hero-title">Introduction to Pinyin <span class="text-accent">&amp; The Four Tones</span></h1>
+      <p class="lesson-hero-title-zh" lang="zh">拼音入门与四声</p>
+      <p class="lesson-hero-desc">Welcome! This is where your Chinese learning journey begins — with the sounds and tones that everything else is built on.</p>
+
+      <ul class="lesson-objectives">
+        <li>Understand what Chinese Pinyin is</li>
+        <li>Learn the four Chinese tones</li>
+        <li>Recognize how tones change the meaning of words</li>
+        <li>Complete a short quiz to test your understanding</li>
+      </ul>
+
+      <a href="#what-is-pinyin" class="btn btn-primary btn-lg">Start Lesson</a>
     </div>
-    <div class="prog-track">
-      <div class="prog-fill" id="prog-fill"></div>
-    </div>
-    <div class="sdots" id="sdots"></div>
-  </div>
+  </section>
 
-  <div class="sections">
-
-    <!-- 0: Learning Objectives -->
-    <div class="sec" data-sec="0">
-      <div class="sec-label">Learning Objectives</div>
-      <h2>By the end of this lesson you will be able to…</h2>
-      <div class="obj-list">
-        <div class="obj-item"><i class="ti ti-circle-check obj-icon"></i>Understand what Pinyin is and why it exists</div>
-        <div class="obj-item"><i class="ti ti-circle-check obj-icon"></i>Recognize the four Mandarin tones and their shapes</div>
-        <div class="obj-item"><i class="ti ti-circle-check obj-icon"></i>Understand why tones change meaning</div>
-        <div class="obj-item"><i class="ti ti-circle-check obj-icon"></i>Pronounce the syllable "ma" using all four tones</div>
+  <!-- Section 2: What is Pinyin? -->
+  <section id="what-is-pinyin">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">什么是拼音</p>
+      <h2 class="section-title">What is Pinyin?</h2>
+      <div class="lesson-card">
+        <p style="margin-bottom: 1rem;">Pinyin is the official Romanization system for Mandarin Chinese — it uses the Latin alphabet you already know to represent Chinese sounds.</p>
+        <p style="margin-bottom: 1rem;">It helps learners pronounce Chinese correctly, even before they can read any Chinese characters.</p>
+        <p style="margin-bottom: 0;">Learning Pinyin is the first step to speaking Chinese — everything else in this course builds on it.</p>
       </div>
     </div>
+  </section>
 
-    <!-- 1: Introduction -->
-    <div class="sec" data-sec="1">
-      <div class="sec-label">Part 1 · Introduction</div>
-      <h2>What is Pinyin?</h2>
-      <p>Chinese characters can look daunting at first. Pinyin is a system that writes Chinese sounds using the Roman alphabet — so you can start speaking right away, even before you learn characters.</p>
-      <div class="info-box">
-        <p>Think of Pinyin like a pronunciation guide. Every Chinese word has a Pinyin spelling, and mastering it is your first big step as a learner.</p>
-      </div>
-    </div>
+  <!-- Section 3: The Four Tones -->
+  <section id="four-tones">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">四声</p>
+      <h2 class="section-title">The Four Tones</h2>
+      <p class="section-subtitle">Mandarin uses four tones — the pitch of your voice changes the meaning of a word, even if the letters are the same.</p>
 
-    <!-- 2: Main Lesson -->
-    <div class="sec" data-sec="2">
-      <div class="sec-label">Part 2 · Main Lesson</div>
-      <h2>What is a tone?</h2>
-      <p>Mandarin is a <strong>tonal language</strong>. The pitch of your voice — whether it goes high, rises, dips, or falls — changes the meaning of a word entirely.</p>
-      <p style="margin-top:.75rem">In English, pitch changes the emotion of a whole sentence. In Mandarin, pitch changes the meaning of every single syllable. There are <strong>four main tones</strong>.</p>
-    </div>
-
-    <!-- 3: The Four Tones -->
-    <div class="sec" data-sec="3">
-      <div class="sec-label">Part 3 · The Four Tones</div>
-      <h2>Tone shapes and sounds</h2>
-      <p>Each tone has a distinct pitch shape. Click play to hear it.</p>
-      <div class="tone-grid" id="tone-grid"></div>
-    </div>
-
-    <!-- 4: Examples -->
-    <div class="sec" data-sec="4">
-      <div class="sec-label">Part 4 · Examples</div>
-      <h2>One syllable, four meanings</h2>
-      <p>The syllable "ma" written with different tones gives four completely different words. Tap any card to hear it.</p>
-      <div class="ex-row" id="ex-row"></div>
-      <div class="info-box" style="margin-top:.85rem">
-        <p>Calling someone's mother "mǎ" (horse) instead of "mā" (mother) would be quite an awkward mistake — this is why tones matter!</p>
-      </div>
-    </div>
-
-    <!-- 5: Repeat After Me -->
-    <div class="sec" data-sec="5">
-      <div class="sec-label">Part 5 · Repeat After Me</div>
-      <h2>Listen and repeat</h2>
-      <p>Press play to hear each tone. Then press "I repeated" three times to track your practice.</p>
-      <div class="rep-grid" id="rep-grid"></div>
-    </div>
-
-    <!-- 6: Common Mistakes -->
-    <div class="sec" data-sec="6">
-      <div class="sec-label">Part 6 · Common Mistakes</div>
-      <h2>Watch out for these</h2>
-      <div class="mis-list">
-        <div class="mis"><strong>Pronouncing all tones the same.</strong> Each tone is a distinct word — treating them alike will confuse native speakers.</div>
-        <div class="mis"><strong>Ignoring tones completely.</strong> Skipping tones when you're tired is a habit that's hard to break later.</div>
-        <div class="mis"><strong>Making the third tone too long.</strong> Tone 3 dips and rises, but keep it short and natural — don't drag it out.</div>
-        <div class="mis"><strong>Remember:</strong> tones are part of the word, not decoration. Learn them together with the syllable from day one.</div>
-      </div>
-    </div>
-
-    <!-- 7: Quiz -->
-    <div class="sec" data-sec="7">
-      <div class="sec-label">Part 7 · Quiz</div>
-      <h2>Quick check — 5 questions</h2>
-      <div class="quiz-card">
-        <div class="qprog-row">
-          <span class="qprog-lbl" id="ql">Question 1 of 5</span>
-          <div class="qprog-track"><div class="qprog-fill" id="qpf"></div></div>
-          <span class="qprog-lbl" id="qscore">0 / 5</span>
+      <div class="tone-grid">
+        <div class="tone-card">
+          <div class="tone-mark" aria-hidden="true">¯</div>
+          <div class="tone-name">First tone</div>
+          <div class="tone-hanzi" lang="zh">妈</div>
+          <div class="tone-pinyin">mā</div>
+          <div class="tone-meaning">mother</div>
+          <button class="audio-btn" data-audio="" aria-label="Play pronunciation of mā">
+            <span class="audio-icon" aria-hidden="true">🔊</span><span class="audio-label">Play</span>
+          </button>
         </div>
-        <div id="quiz-main">
-          <div class="qq-text" id="qq"></div>
-          <div class="qopts" id="qopts"></div>
-          <div class="qfb" id="qfb"></div>
-          <button class="qnext" id="qnext" onclick="nextQ()">Next <i class="ti ti-arrow-right"></i></button>
+
+        <div class="tone-card">
+          <div class="tone-mark" aria-hidden="true">´</div>
+          <div class="tone-name">Second tone</div>
+          <div class="tone-hanzi" lang="zh">麻</div>
+          <div class="tone-pinyin">má</div>
+          <div class="tone-meaning">hemp</div>
+          <button class="audio-btn" data-audio="" aria-label="Play pronunciation of má">
+            <span class="audio-icon" aria-hidden="true">🔊</span><span class="audio-label">Play</span>
+          </button>
         </div>
-        <div class="score-area" id="score-area">
-          <div class="score-big" id="sc-num"></div>
-          <div class="score-msg" id="sc-msg"></div>
-          <button class="retry-btn" onclick="restartQ()">Try again</button>
+
+        <div class="tone-card">
+          <div class="tone-mark" aria-hidden="true">ˇ</div>
+          <div class="tone-name">Third tone</div>
+          <div class="tone-hanzi" lang="zh">马</div>
+          <div class="tone-pinyin">mǎ</div>
+          <div class="tone-meaning">horse</div>
+          <button class="audio-btn" data-audio="" aria-label="Play pronunciation of mǎ">
+            <span class="audio-icon" aria-hidden="true">🔊</span><span class="audio-label">Play</span>
+          </button>
+        </div>
+
+        <div class="tone-card">
+          <div class="tone-mark" aria-hidden="true">`</div>
+          <div class="tone-name">Fourth tone</div>
+          <div class="tone-hanzi" lang="zh">骂</div>
+          <div class="tone-pinyin">mà</div>
+          <div class="tone-meaning">to scold</div>
+          <button class="audio-btn" data-audio="" aria-label="Play pronunciation of mà">
+            <span class="audio-icon" aria-hidden="true">🔊</span><span class="audio-label">Play</span>
+          </button>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- 8: Homework -->
-    <div class="sec" data-sec="8">
-      <div class="sec-label">Part 8 · Homework</div>
-      <h2>Practice before next lesson</h2>
-      <div class="hw-list">
-        <div class="hw-item"><span class="hw-num">1</span>Say mā, má, mǎ, mà out loud 10 times each. Record yourself if possible.</div>
-        <div class="hw-item"><span class="hw-num">2</span>Listen to 5 minutes of native Mandarin (YouTube, podcast) and try to notice the tones.</div>
-        <div class="hw-item"><span class="hw-num">3</span>Write down the four tone marks (ā á ǎ à) from memory — no looking!</div>
-        <div class="hw-item"><span class="hw-num">4</span>Teach someone else what "mā, má, mǎ, mà" mean. Teaching is the best way to remember.</div>
-      </div>
-    </div>
+  <!-- Section 4: Tone Comparison -->
+  <section id="tone-comparison">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">对比</p>
+      <h2 class="section-title">Same Letters, Different Meaning</h2>
+      <p class="section-subtitle">Look at all four together — the only difference is the tone, but the meaning changes completely.</p>
 
-    <!-- 9: Next Lesson -->
-    <div class="sec" data-sec="9">
-      <div class="sec-label">Part 9 · Next Lesson</div>
-      <h2>Coming up next</h2>
-      <div class="preview-card">
-        <div class="prev-header">
-          <div class="prev-tag">Lesson 2</div>
-          <h3>Understanding Pinyin: Initials and Finals</h3>
-          <div class="prev-sub">声母 Initials · 韵母 Finals · How Pinyin combines</div>
-        </div>
-        <div class="prev-body">
-          <div class="prev-topics-label">Topics covered</div>
-          <div class="prev-topics">
-            <div class="prev-topic"><i class="ti ti-point"></i>What are initials (声母)?</div>
-            <div class="prev-topic"><i class="ti ti-point"></i>What are finals (韵母)?</div>
-            <div class="prev-topic"><i class="ti ti-point"></i>How Pinyin syllables are built by combining initials and finals</div>
+      <div class="lesson-card">
+        <div class="tone-compare-row">
+          <div class="tone-compare-item">
+            <div class="tone-hanzi" lang="zh">妈</div>
+            <span class="tone-pinyin">mā</span>
+            <span class="tone-meaning">mother</span>
+          </div>
+          <div class="tone-compare-item">
+            <div class="tone-hanzi" lang="zh">麻</div>
+            <span class="tone-pinyin">má</span>
+            <span class="tone-meaning">hemp</span>
+          </div>
+          <div class="tone-compare-item">
+            <div class="tone-hanzi" lang="zh">马</div>
+            <span class="tone-pinyin">mǎ</span>
+            <span class="tone-meaning">horse</span>
+          </div>
+          <div class="tone-compare-item">
+            <div class="tone-hanzi" lang="zh">骂</div>
+            <span class="tone-pinyin">mà</span>
+            <span class="tone-meaning">to scold</span>
           </div>
         </div>
-        <div class="prev-footer">
-          <span class="pf-left">Complete lesson 1 homework first</span>
-          <span class="pf-right">Lesson 2 <i class="ti ti-arrow-right"></i></span>
+        <p style="margin-bottom: 0; text-align: center; color: var(--color-text-muted);">Changing the tone changes the word entirely — so tones are never optional in Chinese.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Practice -->
+  <section id="practice">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">练习</p>
+      <h2 class="section-title">Practice</h2>
+      <p class="section-subtitle">Listen to each tone and try saying it out loud yourself.</p>
+
+      <div class="practice-grid">
+        <div class="practice-card">
+          <div class="tone-hanzi" lang="zh">妈</div>
+          <p class="tone-pinyin" style="margin-bottom: 0.75rem;">mā</p>
+          <button class="audio-btn" data-audio="" aria-label="Play pronunciation of mā">
+            <span class="audio-icon" aria-hidden="true">🔊</span><span class="audio-label">Listen &amp; repeat</span>
+          </button>
+        </div>
+        <div class="practice-card">
+          <div class="tone-hanzi" lang="zh">麻</div>
+          <p class="tone-pinyin" style="margin-bottom: 0.75rem;">má</p>
+          <button class="audio-btn" data-audio="" aria-label="Play pronunciation of má">
+            <span class="audio-icon" aria-hidden="true">🔊</span><span class="audio-label">Listen &amp; repeat</span>
+          </button>
+        </div>
+        <div class="practice-card">
+          <div class="tone-hanzi" lang="zh">马</div>
+          <p class="tone-pinyin" style="margin-bottom: 0.75rem;">mǎ</p>
+          <button class="audio-btn" data-audio="" aria-label="Play pronunciation of mǎ">
+            <span class="audio-icon" aria-hidden="true">🔊</span><span class="audio-label">Listen &amp; repeat</span>
+          </button>
+        </div>
+        <div class="practice-card">
+          <div class="tone-hanzi" lang="zh">骂</div>
+          <p class="tone-pinyin" style="margin-bottom: 0.75rem;">mà</p>
+          <button class="audio-btn" data-audio="" aria-label="Play pronunciation of mà">
+            <span class="audio-icon" aria-hidden="true">🔊</span><span class="audio-label">Listen &amp; repeat</span>
+          </button>
         </div>
       </div>
     </div>
+  </section>
 
-  </div><!-- /sections -->
-</div><!-- /app -->
+  <!-- Section 6: Quick Quiz -->
+  <section id="quiz">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">小测验</p>
+      <h2 class="section-title">Quick Quiz</h2>
+      <p class="section-subtitle">Let's check what you've learned about the four tones.</p>
+
+      <div class="quiz-card" id="quiz-root">
+        <!-- populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Lesson Summary -->
+  <section id="summary">
+    <div class="container">
+      <p class="section-eyebrow" lang="zh">总结</p>
+      <h2 class="section-title">Lesson Summary</h2>
+      <div class="lesson-card">
+        <p style="margin-bottom: 1rem;">Today you learned:</p>
+        <ul class="summary-list">
+          <li>What Pinyin is</li>
+          <li>The four Chinese tones</li>
+          <li>Why tones are important — the same letters can mean completely different things</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Next Lesson Preview -->
+  <section id="next-preview">
+    <div class="container">
+      <div class="next-lesson-card">
+        <p class="next-lesson-tag">Next lesson</p>
+        <h3 class="next-lesson-title">Chinese Initials and Finals</h3>
+        <p class="next-lesson-title-zh" lang="zh">声母与韵母</p>
+        <ul class="next-lesson-points">
+          <li>What initials are</li>
+          <li>What finals are</li>
+          <li>How initials and finals combine to form Chinese syllables</li>
+          <li>How to read your first complete Pinyin combinations</li>
+        </ul>
+        <a href="../lesson2/index.html" class="btn btn-primary btn-lg">Next Lesson →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="lesson-nav-footer">
+  <button class="btn btn-ghost" disabled title="This is the first lesson">← Previous lesson</button>
+  <a href="../index.html#free-trial" class="btn btn-outline">Back to course</a>
+  <a href="../lesson2/index.html" class="btn btn-primary">Next lesson →</a>
+</footer>
 
 <script src="script.js"></script>
 </body>
